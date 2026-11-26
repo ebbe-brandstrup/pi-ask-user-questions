@@ -239,6 +239,16 @@ The tool includes `promptSnippet` and `promptGuidelines` so the LLM knows when a
 - Groups related questions in a single call
 - Includes "Other" escape hatches by default
 
+## Running the terminal tests
+
+On macOS or Linux with Pi and Python 3.11+ on `PATH`, run:
+
+```sh
+python3 tests/test_terminal.py
+```
+
+The tests launch Pi in a pseudo-terminal with temporary settings and a scripted model. No API key or network access is needed.
+
 ## Dependencies
 
 | Package                         | Role                                              |
